@@ -1,0 +1,23 @@
+{
+  "vehiculo": "Toyota Avensis",
+  "actualizado": "2026-12-09",
+  "punto_cero_km": 329240,
+  "repostajes": [
+    {"n": 1, "fecha": "2026-09-23", "km": 329240, "litros": 47.09, "eur_l": 1.869, "importe": 88.01, "vale": null},
+    {"n": 2, "fecha": "2026-10-05", "km": 329852, "litros": 42.65, "eur_l": 1.829, "importe": 78.01, "vale": null},
+    {"n": 3, "fecha": "2026-10-13", "km": 330489, "litros": 27.49, "eur_l": 1.819, "importe": 50.00, "vale": 1},
+    {"n": 4, "fecha": "2026-10-19", "km": 330944, "litros": 27.49, "eur_l": 1.819, "importe": 50.00, "vale": 2},
+    {"n": 5, "fecha": "2026-10-22", "km": 331265, "litros": 27.49, "eur_l": 1.819, "importe": 50.00, "vale": 3},
+    {"n": 6, "fecha": "2026-10-27", "km": 331683, "litros": 27.94, "eur_l": 1.7895, "importe": 50.00, "vale": 4},
+    {"n": 7, "fecha": "2026-11-04", "km": 332266, "litros": 27.49, "eur_l": 1.8219, "importe": 50.00, "vale": 5},
+    {"n": 8, "fecha": "2026-11-06", "km": 332536, "litros": 27.79, "eur_l": 1.799, "importe": 50.00, "vale": 6},
+    {"n": 9, "fecha": "2026-11-14", "km": 333125, "litros": 28.26, "eur_l": 1.769, "importe": 50.00, "vale": 7},
+    {"n": 10, "fecha": "2026-11-18", "km": 333506, "litros": 28.43, "eur_l": 1.7599, "importe": 50.00, "vale": 8},
+    {"n": 11, "fecha": "2026-11-25", "km": 334031, "litros": 29.96, "eur_l": 1.6669, "importe": 50.00, "vale": 9},
+    {"n": 12, "fecha": "2026-11-29", "km": 334466, "litros": 30.32, "eur_l": 1.649, "importe": 50.00, "vale": 10},
+    {"n": 13, "fecha": "2026-12-09", "km": 334945, "litros": 45.66, "eur_l": 1.599, "importe": 73.01, "vale": null}
+  ],
+  "mantenimiento": [
+    {"fecha": "2026-10-09", "km": null, "concepto": "ITV (favorable)", "importe": 55.00}
+  ]
+}
