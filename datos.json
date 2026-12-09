@@ -18,6 +18,7 @@
     {"n": 13, "fecha": "2026-12-09", "km": 334945, "litros": 45.66, "eur_l": 1.599, "importe": 73.01, "vale": null}
   ],
   "mantenimiento": [
-    {"fecha": "2026-10-09", "km": null, "concepto": "ITV (favorable)", "importe": 55.00}
+    {"fecha": "2026-10-09", "km": null, "concepto": "ITV (favorable)", "importe": 55.00},
+    {"fecha": "2026-12-09", "km": 334936, "concepto": "Cambio de batería", "importe": 236.97, "taller": "Toyota Labasa (Cartagena)", "factura": "TC0702/26 3655", "pago": "tarjeta de crédito"}
   ]
 }
